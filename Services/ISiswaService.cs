@@ -4,9 +4,9 @@ namespace SchoolApi.Services;
 
 public interface ISiswaService
 {
-    IEnumerable<SiswaResponeDto> GetAll(string? kelas);
+    IEnumerable<SiswaResponseDto> GetAll(string? kelas);
     SiswaResponseDto? GetById(int id);
-    (SiswaResponseDto? Data, string? Error) Create(CreateSiswaDto dto);
+    (SiswaResponseDto? Data, string? Error) Create(TambahSiswaDto dto);
     SiswaResponseDto? Update(int id, UpdateSiswaDto dto);
     bool Delete(int id);
 }

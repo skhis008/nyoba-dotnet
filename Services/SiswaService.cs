@@ -27,7 +27,7 @@ public class SiswaService : ISiswaService
         return siswa is null ? null : MapToResponse(siswa);
     }
 
-    public (SiswaResponseDto? Data, string? Error) Create(CreateSiswaDto dto)
+    public (SiswaResponseDto? Data, string? Error) Create(TambahSiswaDto dto)
     {
         if (string.IsNullOrWhiteSpace(dto.Nis) ||
             string.IsNullOrWhiteSpace(dto.Nama) ||

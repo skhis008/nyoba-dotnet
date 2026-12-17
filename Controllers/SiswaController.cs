@@ -26,7 +26,7 @@ public class SiswaController(ISiswaService siswaService) : ControllerBase
     }
 
     [HttpPost]
-    public ActionResult<SiswaResponseDto> Create([FromBody] CreateSiswaDto dto)
+    public ActionResult<SiswaResponseDto> Create([FromBody] TambahSiswaDto dto)
     {
         var (data, error) = siswaService.Create(dto);
         if (error is not null)
